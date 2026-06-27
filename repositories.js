@@ -1,0 +1,1 @@
+module.exports={...require('./ChannelRepository'),...require('./VideoRepository'),...require('./ResearchSessionRepository'),...require('./StatisticsRepository'),...require('./PatternRepository'),...require('./StrategyRepository'),...require('./OutlierRepository'),...require('./OpportunityRepository'),...require('./GenomeRepository'),...require('./ReportRepository')};
